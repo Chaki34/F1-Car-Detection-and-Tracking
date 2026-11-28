@@ -1,0 +1,25 @@
+# Datasets
+Formula-One-Car-Detection--1/
+f1_classification_dataset/
+f1_classification_clean/
+f1_dataset/
+
+# Generated videos and tracking runs
+runs/
+F1_YOLO_Project/
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# Temporary files
+*.zip
+*.tar.gz
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Secrets
+.env
+.env.*
